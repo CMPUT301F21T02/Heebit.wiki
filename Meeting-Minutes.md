@@ -1,4 +1,4 @@
-## **START: October 7, 2021 5:30 PM** 115 mins
+## **START: October 7, 2021 5:30 PM**: 115 mins
 
 
 * Created Meeting Minutes
@@ -11,7 +11,7 @@
 
 
 ***
-## **START: October 8, 2021 6:00 PM** 92 mins
+## **START: October 8, 2021 6:00 PM** : 92 mins
 
 - We did the storyboard together as a rough draft and then we made a good draft on a website: [Storyboard](https://whimsical.com/spacejuice-R4VcYMWVfKWPVEN5bB7Bic)
 - Confirmed the backlog and the risk level
