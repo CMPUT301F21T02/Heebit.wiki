@@ -11,11 +11,11 @@
 
 
 ***
-## **START: October 8, 2021 6:00 PM** 
+## **START: October 8, 2021 6:00 PM** 92 mins
 
 - We did the storyboard together as a rough draft and then we made a good draft on a website: [Storyboard](https://whimsical.com/spacejuice-R4VcYMWVfKWPVEN5bB7Bic)
 - Confirmed the backlog and the risk level
 - Confirmed half-way point: login, main, add habit, edit habit, habit event
 
 
-**END: 7:25 PM**
+**END: 7:32 PM**
