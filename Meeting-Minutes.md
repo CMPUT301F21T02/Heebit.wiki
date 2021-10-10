@@ -29,6 +29,18 @@ All members contributed via discord voice meeting and screen sharing to collecti
 - We looked over our storyboard and double checked everything was the way we wanted it to be
 - Brainstormed for a better group name
 
+### Storyboard Deets
+* Change Edit Habits to Habit Details
+* change edit a habit to Habit details
+* clicking button opens it
+* Change main page so clicking habit also opens Habit Details
+
+### Tasks
+
+* Heeba: work on followers page and follower details etc
+* Going to add UML page/person on Tuesday
+
+
 All members contributed via discord voice meeting and screen sharing to collectively agreeing on 
 
 **END: 12: PM**
