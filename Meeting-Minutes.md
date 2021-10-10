@@ -26,8 +26,9 @@ All members contributed via discord voice meeting and screen sharing to collecti
 
 ## **START: October 10, 2021 12:00 PM** : 53 mins
 
-- We looked over our storyboard and double checked everything was the way we wanted it to be
-- Brainstormed for a better group name
+* We looked over our storyboard and double checked everything was the way we wanted it to be
+* Brainstormed for a better group name
+* Harish got much of the storyboard draft done and presented
 
 ### Storyboard Deets
 * Change Edit Habits to Habit Details
