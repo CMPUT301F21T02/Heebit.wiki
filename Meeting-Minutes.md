@@ -32,7 +32,6 @@ All members contributed via discord voice meeting and screen sharing to collecti
 
 ### Storyboard Deets
 * Change Edit Habits to Habit Details
-* change edit a habit to Habit details
 * clicking button opens it
 * Change main page so clicking habit also opens Habit Details
 
