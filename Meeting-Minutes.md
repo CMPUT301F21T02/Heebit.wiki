@@ -44,3 +44,15 @@ All members contributed via discord voice meeting and screen sharing to collecti
 All members contributed via discord voice meeting and screen sharing to collectively agreeing on 
 
 **END: 12:51 PM**
+
+## **START: October 22, 2021 12:00 PM : 90 mins
+
+We discussed everything we had to do
+We made sure everyone were up to date 
+We made new goals to get done by Tuesday
+Fixing the backlog for everyone's task
+
+
+
+**END: 8:20 PM
+
