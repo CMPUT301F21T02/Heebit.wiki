@@ -45,7 +45,7 @@ All members contributed via discord voice meeting and screen sharing to collecti
 
 **END: 12:51 PM**
 
-## **START: October 22, 2021 12:00 PM : 90 mins
+## START: October 22, 2021 12:00 PM : 90 mins
 
 We discussed everything we had to do
 We made sure everyone were up to date 
