@@ -56,3 +56,17 @@ Fixing the backlog for everyone's task
 
 **END: 8:20 PM**
 
+
+## **START: October 24, 2021 6:00 PM** : 
+
+* Brad created list on simplified tasks to do by Tues (Check discord)
+* Xuanhao and Josh created Add Habit XML
+* Harish created Overview XML and edited Member Java and fixed .gitignore
+* Brad worked on MainActivity
+
+### Tasks
+
+* Check Discord for tasks
+* Work on XML!
+
+**END: 7:00 PM**
