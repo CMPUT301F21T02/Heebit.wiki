@@ -58,7 +58,7 @@ Fixing the backlog for everyone's task
 
 ***
 
-## **START: October 24, 2021 6:00 PM** : 
+## **START: October 24, 2021 6:00 PM** : 60 mins
 
 * Brad created list on simplified tasks to do by Tues (Check discord)
 * Xuanhao and Josh created Add Habit XML
@@ -71,3 +71,31 @@ Fixing the backlog for everyone's task
 * Work on XML!
 
 **END: 7:00 PM**
+
+## **START: October 26, 2021 7:00 PM** : 60 mins
+
+* Updated each other on what we have done and what we need to do
+
+### Tasks
+
+* Check Discord for tasks
+
+
+**END: 8:00 PM**
+
+## **START: November 1, 2021 8:00 PM** : 30 mins
+
+* Brad did the edit/deleting habits part of connecting it to firestore
+* Heeba worked on the Detail habits
+* Yuchen and Xaunhao have been working on firestore stuff
+
+### Tasks
+
+* Check Discord and keep each other updated 
+* Heeba and Yuchen work on the XML
+* Xuanhao and Heeba work on Javadocs
+* Josh and Harish/Xuanhao work on testcases
+* Brad is going to fix the app so firestore updates add habits right away
+* Heeba and Brad are going to fix the format for detail habits
+
+**END: 8:30 PM**
