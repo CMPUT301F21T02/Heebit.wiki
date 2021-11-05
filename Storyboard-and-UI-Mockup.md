@@ -1,4 +1,4 @@
-[url=https://ibb.co/HnbxjBf][img]https://i.ibb.co/nzYnF6N/Space-Juice.png[/img][/url]
+[url=https://ibb.co/HnbxjBf][img]https://i.ibb.co/HnbxjBf/Space-Juice.png[/img][/url]
 
 ## Image hosted on: https://ibb.co/HnbxjBf
 ## Project on: https://whimsical.com/spacejuice-R4VcYMWVfKWPVEN5bB7Bic
