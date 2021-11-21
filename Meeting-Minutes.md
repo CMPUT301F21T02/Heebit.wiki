@@ -99,3 +99,17 @@ Fixing the backlog for everyone's task
 * Heeba and Brad are going to fix the format for detail habits
 
 **END: 8:30 PM**
+
+***
+
+## **START: November 20, 2021 7:00 PM** : 92 mins
+
+* Going with Robotium for testing
+* Josh will run with Harish on Robotium
+* Xuanhao and Heeba: GPS addition 
+* Brad: Missed Habits 
+* Yuchen: Habit event controller bug fix ongoing
+
+**END: 7:38 PM**
+
+***
