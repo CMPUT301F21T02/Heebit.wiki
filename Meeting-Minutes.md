@@ -102,7 +102,7 @@ Fixing the backlog for everyone's task
 
 ***
 
-## **START: November 20, 2021 7:00 PM** : 92 mins
+## **START: November 20, 2021 7:00 PM** : 38 mins
 
 * Going with Robotium for testing
 * Josh will run with Harish on Robotium
